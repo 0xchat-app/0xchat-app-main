@@ -32,6 +32,7 @@ class Relays {
     'wss://eden.nostr.land',
     'wss://nostr.data.haus',
     'wss://relay.ditto.pub',
+    'wss://relay.nostrcheck.me',
   ];
 
   List<String> recommendDMRelays = [
