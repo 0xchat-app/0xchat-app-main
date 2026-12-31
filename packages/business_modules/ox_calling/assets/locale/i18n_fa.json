@@ -10,5 +10,7 @@
   "str_invite_you_to_a_video_call": "شما را به یک تماس ویدئویی دعوت می‌کند...",
   "str_call_connecting": "در حال اتصال...",
   "str_call_busy": "خط مشغول است",
-  "str_voice_call_in_use": "تماس صوتی در حال استفاده"
+  "str_voice_call_in_use": "تماس صوتی در حال استفاده",
+  "str_foreground_service_notification": "سرویس پس‌زمینه هنگام جابه‌جایی بین برنامه‌ها تماس شما را فعال نگه می‌دارد",
+  "str_foreground_service_active": "سرویس پس‌زمینه برای حفظ تماس شما در حال اجراست"
 }
